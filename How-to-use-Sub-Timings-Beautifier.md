@@ -121,7 +121,9 @@ You can lower the value, but that would undo the effect of making the caps consi
 
 ### 21. Also connect TO shot cuts
 As stated in option 20, when the gap between two subtitles is smaller than the set value but title 1's out-cue is on a shot cut, the gap will not be touched.
+
 However, in the case title 1's out-cue is "free" and title 2's in-cue is on the shot cut, the two subtitles will still be connected. This is because the effect when viewing feels a bit "off" in my experience.
+
 You can disable this option if you want the gaps to be left untouched in this situation as well.
 
 ![](https://i.imgur.com/dFmPmGf.png)
@@ -139,7 +141,7 @@ You could use this option for subtitles where all titles could be extended to im
 
 However, most American subtitles (and translated American subtitles, used by Netflix and Amazon Prime Video) have such appalling syncs that this feature just isn't enough. Those contain subtitles that appear **after** actors have started speaking and subtitles that disappear **before** actors are done speaking, because they are synced to shot cuts too rigorously (you can read the ridiculous timing guidelines [here](https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements)).
 
-In that case, you could either apply this function and check everything manually afterwards, or extend **all** subtitles with Subtitle Edit, fix incorrectly extended titles (e.g. forced narratives) and then use Sub Timings Beautifier to snap the new timings to near shot cuts.
+In that case, you could either apply this function and check everything manually afterwards, or extend **all** subtitles with e.g. Subtitle Edit, fix incorrectly extended titles (e.g. forced narratives) and then use Sub Timings Beautifier to snap the new timings to near shot cuts.
 
 ### 23. Process SRT
 Click this button to open the .srt file you wish to beautify. After processing, you will be asked where the beautified .srt file should be saved.

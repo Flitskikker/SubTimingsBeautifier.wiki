@@ -1,5 +1,3 @@
-# How to use Sub Timings Beautifier
-
 Obviously, a versatile tool like this requires some explanation. Below you will find instructions and examples per feature.
 
 ![Main screen](https://i.imgur.com/CU8tq6W.png)

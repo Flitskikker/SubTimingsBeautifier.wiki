@@ -48,7 +48,7 @@ In the case of two connected subtitles, the cue that is closest to the shot cut 
 ![](https://i.imgur.com/NgmOgbH.png)
 
 ### 12. Only allow gaps before shot cuts
-Some subtitling guideliens (such Netflix's) only allow gaps _before_ shot cuts. You can check this box to enforce that.
+Some subtitling guidelines (such Netflix's) only allow gaps _before_ shot cuts. You can check this box to enforce that.
 
 In the case of two connected subtitles, title 2's in-cue will always be placed on the shot cut, even if title 1's out-cue is closer to the shot cut.
 
